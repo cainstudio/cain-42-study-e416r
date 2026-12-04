@@ -1,0 +1,17 @@
+{
+ "seals": {
+  "e416r-code-rsi-crosshost-2026-11-27": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e416r-code-rsi-crosshost-2026-11-27/",
+   "decision_id": "fd_5653d730225d43c3ba55c713",
+   "ip_flagged": 0,
+   "merkle_root": "1f93eb05be5fa76230284a4f5ffb9013d08226438655b4d9799e5408dcb1b147",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000000562",
+   "seal_number": 562,
+   "sealed_at": "2026-11-27T13:14:16Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry restored from the signed seal file)"
+  }
+ }
+}
